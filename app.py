@@ -1,5 +1,6 @@
 from flask import Flask, render_template, request, redirect, url_for
 from models import Criterio, Escala, Formula, Cuestionario, GestorCuestionarios
+import webbrowser, threading,socket
 
 app = Flask(__name__)
 gestor = GestorCuestionarios()
@@ -88,5 +89,29 @@ def estudiante(quiz_id):
         return render_template('resultado.html', puntaje=puntaje, respuestas=respuestas, puntaje_maximo=puntaje_maximo)
     return render_template('estudiante.html', cuestionario=cuestionario)
 
+def obtener_ip_local():
+    s = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
+    try:
+        # No importa si no hay internet, no se llega a conectar
+        s.connect(("8.8.8.8", 80))
+        ip = s.getsockname()[0]
+    except Exception:
+        ip = "127.0.0.1"
+    finally:
+        s.close()
+    return ip
+
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000, debug=True)
+    local_ip = obtener_ip_local()
+    port = 5000
+
+    print(f"Servidor corriendo en: http://{local_ip}:{port}")
+    print("Abrilo en tu PC o en otro dispositivo conectado a la misma red.")
+
+    # Abrir navegador en la IP correcta
+    threading.Timer(1, lambda: webbrowser.open(f"http://{local_ip}:{port}")).start()
+
+    # Escuchar en todas las interfaces
+    app.run(host="0.0.0.0", port=port, debug=True)
+
+

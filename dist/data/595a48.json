@@ -1,0 +1,20 @@
+{
+    "id": "595a48",
+    "criterios": [
+        {
+            "texto": "Siento que participo poco en clase"
+        },
+        {
+            "texto": "No me relaciono con mis compa\u00f1eros"
+        },
+        {
+            "texto": "Me cuesta leer en clase"
+        }
+    ],
+    "escala": {
+        "En desacuerdo": 1,
+        "De acuerdo": 2,
+        "Muy de acuerdo": 3
+    },
+    "formula": "directa"
+}
