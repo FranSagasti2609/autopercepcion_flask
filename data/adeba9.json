@@ -1,0 +1,20 @@
+{
+    "id": "adeba9",
+    "criterios": [
+        {
+            "texto": "Me cuesta leer en clase"
+        },
+        {
+            "texto": "Leo en mi casa a diario"
+        },
+        {
+            "texto": "2x3 leo manga"
+        }
+    ],
+    "escala": {
+        "Poco": 1,
+        "Correcto": 2,
+        "Mucho": 3
+    },
+    "formula": "directa"
+}

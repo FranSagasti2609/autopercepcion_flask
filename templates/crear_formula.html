@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puntaje</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Seleccionar fórmula</h1>
+<form method='post'>
+    <label><input type='radio' name='tipo' value='directa' checked> Directa</label><br>
+    <label><input type='radio' name='tipo' value='inversa'> Inversa</label><br>
+    <input type='submit' value='Guardar y ver cuestionario'>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Realizar cuestionario</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Responde el cuestionario</h1>
+<form method='post'>
+
+{% for crit in cuestionario.criterios %}
+    <p>{{ crit.texto }}</p>
+    {% for texto, valor in cuestionario.escala.opciones.items() %}
+        <label><input type='radio' name='{{ crit.texto }}' value='{{ valor }}' required> {{ texto }}</label><br>
+    {% endfor %}
+{% endfor %}
+
+    <input type='submit' value='Enviar'>
+</form>
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creación de escala</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Definir escala</h1>
+<form method='post'>
+    <p>Define opciones con su valor:</p>
+    <div id="opciones-container">
+        <div>
+            <input type='text' name='opcion_texto_1' placeholder='Escriba el enunciado'>
+            <input type='number' name='opcion_valor_1' placeholder='Valor'>
+        </div>
+    </div>
+    <button type="button" onclick="agregarOpcion()">Añadir otra opción</button>
+    <br><br>
+    <input type='submit' value='Guardar y continuar'>
+</form>
+
+<script>
+    let contador = 1;
+    function agregarOpcion() {
+        contador++;
+        const container = document.getElementById('opciones-container');
+        const nuevaOpcion = document.createElement('div');
+        nuevaOpcion.innerHTML = `
+            <input type='text' name='opcion_texto_${contador}' placeholder='Escriba el enunciado'>
+            <input type='number' name='opcion_valor_${contador}' placeholder='Valor'>
+        `;
+        container.appendChild(nuevaOpcion);
+    }
+</script>
+</body>
+</html>

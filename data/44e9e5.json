@@ -1,0 +1,19 @@
+{
+    "id": "44e9e5",
+    "criterios": [
+        {
+            "texto": "Siento que participo poco en clase"
+        },
+        {
+            "texto": "En clase no puedo relacionarme con mis compa\u00f1eros"
+        },
+        {
+            "texto": "Formo grupos fijos de trabajo"
+        }
+    ],
+    "escala": {
+        "De acuerdo": 2,
+        "En desacuerdo": 1
+    },
+    "formula": "directa"
+}

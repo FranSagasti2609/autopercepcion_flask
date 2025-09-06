@@ -1,0 +1,19 @@
+{
+    "id": "683803",
+    "criterios": [
+        {
+            "texto": "No me relaciono con mis compa\u00f1eros"
+        },
+        {
+            "texto": "En clase no suelo trabajar en grupo"
+        },
+        {
+            "texto": "Trabajo bien con pocos compa\u00f1eros"
+        }
+    ],
+    "escala": {
+        "En desacuerdo": 1,
+        "De acuerdo": 2
+    },
+    "formula": "directa"
+}

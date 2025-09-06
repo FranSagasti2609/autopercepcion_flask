@@ -1,0 +1,12 @@
+{
+    "id": "e3c7d3",
+    "criterios": [
+        {
+            "texto": "Me cuesta leer en clase"
+        }
+    ],
+    "escala": {
+        "Bajo": 2
+    },
+    "formula": "directa"
+}

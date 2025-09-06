@@ -1,0 +1,77 @@
+/* Estilos generales para el cuerpo de la página */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Estilo para los contenedores principales de los formularios */
+.container {
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 600px;
+    width: 100%;
+}
+
+/* Estilo para los títulos */
+h1 {
+    color: #0031f5;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Estilo para los campos de entrada de texto */
+input[type="text"], input[type="number"] {
+    width: calc(100% - 20px);
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Estilo para los botones */
+input[type="submit"], button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover, button:hover {
+    background-color: #45a049;
+}
+
+/* Estilo para los labels de radio buttons */
+label {
+    margin-right: 15px;
+}
+
+/*Alineo titulos y el texto al medio*/
+h1, h2, h3, p{
+    text-align: center;
+}
+
+ul {
+    list-style: none;
+    padding-left: 0;
+    text-align: center;
+}
+ul li {
+    margin: 6px 0;
+}
+
+.centered-container {
+    text-align: center;
+}

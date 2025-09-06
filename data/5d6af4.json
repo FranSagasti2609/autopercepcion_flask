@@ -1,0 +1,16 @@
+{
+    "id": "5d6af4",
+    "criterios": [
+        {
+            "texto": "Me cuesta leer en clase"
+        },
+        {
+            "texto": "En casa no leo demasiado"
+        }
+    ],
+    "escala": {
+        "Muy de acuerdo": 4,
+        "De acuerdo": 3
+    },
+    "formula": "directa"
+}
